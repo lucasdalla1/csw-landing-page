@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Lucas Marsalha</title>
+    <link rel="icon" href="img/favicon.png">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Lucas Dalla Bernadina Marsalha</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="curriculo.html">Currículo</a>
+            <a href="github.html">GitHub</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Entre em Contato</h2>
+            <p>Telefone: (XX) XXXXX-XXXX</p>
+            <p>E-mail: mei.lucasmarsalha@gmail.com</p>
+        </section>
+
+        <section>
+            <h2>Formulário de Contato</h2>
+            <form action="mailto:mei.lucasmarsalha@gmail.com" method="post" enctype="text/plain">
+
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+                <label>Pessoa física ou jurídica:</label>
+                <div class="radio-group">
+                    <input type="radio" id="fisica" name="tipo_pessoa" value="fisica">
+                    <label for="fisica">Pessoa Física</label>
+                    <input type="radio" id="juridica" name="tipo_pessoa" value="juridica">
+                    <label for="juridica">Pessoa Jurídica</label>
+                </div>
+
+                <label for="horario">Melhor horário de contato:</label>
+                <select id="horario" name="horario">
+                    <option value="">Selecione...</option>
+                    <option value="manha">Manhã (8h - 12h)</option>
+                    <option value="tarde">Tarde (12h - 18h)</option>
+                    <option value="noite">Noite (18h - 21h)</option>
+                </select>
+
+                <label>Tipo de serviço desejado (<a href="servicos.html">ver detalhes e preços</a>):</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="estatico" name="servico" value="estatico">
+                    <label for="estatico">Site estático</label><br>
+                    <input type="checkbox" id="dinamico" name="servico" value="dinamico">
+                    <label for="dinamico">Site dinâmico</label><br>
+                    <input type="checkbox" id="avancado" name="servico" value="avancado">
+                    <label for="avancado">Site avançado</label><br>
+                    <input type="checkbox" id="portfolio" name="servico" value="portfolio">
+                    <label for="portfolio">Portfólio pessoal</label><br>
+                    <input type="checkbox" id="landing" name="servico" value="landing">
+                    <label for="landing">Landing page</label><br>
+                    <input type="checkbox" id="sistema" name="servico" value="sistema">
+                    <label for="sistema">Sistema de gestão</label>
+                </div>
+
+                <label for="descricao">Descrição do que deseja contratar:</label>
+                <textarea id="descricao" name="descricao" rows="5"
+                    placeholder="Descreva o que você precisa..."></textarea>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Lucas Dalla Bernadina Marsalha - 2026</p>
+    </footer>
+
+</body>
+
+</html>
